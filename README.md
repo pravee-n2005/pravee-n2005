@@ -45,11 +45,11 @@
 
 I am a **Computer Science undergraduate specializing in Big Data Analytics** with practical experience building production-grade software systems, AI-powered applications, and data-driven products.
 
-Currently working as a **Software Developer Intern at BIGIN Insurance Brokers Pvt Ltd**, where I contribute to a full-stack insurance management platform involving policy operations, reporting systems, invoice workflows, database management, authentication, and role-based access control.
+I worked as a **Software Developer Intern at BIGIN Insurance Brokers Pvt Ltd**, where I contributed to a full-stack insurance management platform involving policy operations, reporting systems, invoice workflows, database management, authentication, and role-based access control.
 
 I enjoy building software that solves real business problems and I'm currently expanding my skills in **Cloud, DevOps, Backend Engineering, AI Engineering, and MLOps**.
 
-I’m also building **NEXBIT**, an early-stage AI and software engineering startup with the tagline **“Intelligence Into Impact.”** Through NEXBIT, I’m exploring practical AI applications, custom software, intelligent automation, and cloud/platform solutions that help businesses work more effectively.
+I’m also building **COGMUNK**, an early-stage AI and software engineering startup with the tagline **“Intelligence Into Impact.”** Through COGMUNK, I’m exploring practical AI applications, custom software, intelligent automation, and cloud/platform solutions that help businesses work more effectively.
 
 ### Open To
 
@@ -63,11 +63,11 @@ I’m also building **NEXBIT**, an early-stage AI and software engineering start
 
 ---
 
-# 🚀 Building NEXBIT — Intelligence Into Impact
+# 🚀 Building COGMUNK — Intelligence Into Impact
 
-**NEXBIT** is my early-stage AI and software engineering initiative focused on building useful technology that solves real business problems.
+**COGMUNK** is my early-stage AI and software engineering initiative focused on building useful technology that solves real business problems.
 
-### What NEXBIT Is Exploring
+### What COGMUNK Is Exploring
 
 - **AI Engineering** — practical AI-powered applications and assistants
 - **Software Engineering** — custom web applications, APIs, and backend systems
@@ -77,7 +77,7 @@ I’m also building **NEXBIT**, an early-stage AI and software engineering start
 
 ### Initial Customer Discovery
 
-NEXBIT is initially exploring operational challenges faced by **insurance agencies and brokers**, with an emphasis on understanding real workflows before proposing or building solutions. This is an initial market focus, not a permanent limitation.
+COGMUNK is initially exploring operational challenges faced by **insurance agencies and brokers**, with an emphasis on understanding real workflows before proposing or building solutions. This is an initial market focus, not a permanent limitation.
 
 *Current stage: customer discovery, service definition, and early product validation.*
 
@@ -281,9 +281,9 @@ Interactive Formula 1 analytics dashboard featuring predictive modeling, race an
 
 ## Software Developer Intern — BIGIN Insurance Brokers Pvt Ltd
 
-**May 2026 – Present**
+**May 2026 – Sep 2026**
 
-Building and maintaining a full-stack insurance management platform using React, Node.js, PostgreSQL, Express, and Prisma ORM.
+Built and maintained a full-stack insurance management platform using React, Node.js, PostgreSQL, Express, and Prisma ORM.
 
 ### Responsibilities
 
@@ -462,7 +462,7 @@ Learning:
   - MLOps
 
 Building:
-  - BIGIN Insurance Management Platform
+  - COGMUNK
   - Backend Systems
   - Cloud & DevOps Projects
 
