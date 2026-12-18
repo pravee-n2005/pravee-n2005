@@ -15,10 +15,6 @@
 
 <p align="center">
 
-<a href="https://portfolio-ruby-mu-49.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-blueviolet?style=for-the-badge"/>
-</a>
-
 <a href="https://www.linkedin.com/in/praveen-adithya-b-7bb79b275/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blueviolet?style=for-the-badge"/>
 </a>
